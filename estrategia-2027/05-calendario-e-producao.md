@@ -13,10 +13,7 @@
 | 16/12 | Criar o **lead magnet**: "Calculadora de preço de camiseta" (planilha) | Isca pronta |
 | 16/12 | Criar o canal/comunidade no WhatsApp "Marca com Propósito" | Lista própria |
 | 17–18/12 | Montar o cenário fixo de gravação (arara, prensa, luz) | Set pronto |
-| **19/12 (dia de gravação 1)** | Y01 (abertura da Série) + EP2 e EP3 + R09 (história da Crewolada) | 1 longo + 3 curtos |
-| 20–23/12 | Edição com o fluxo do Claude (abaixo) + capas no Kittl | Material pronto |
-| **26/12 (dia de gravação 2)** | Y02 (DTF guia completo) + EP4 e EP5 + R02, R05 | 1 longo + 4 curtos |
-| **28 ou 29/12 (extra, se der)** | Y03 (Kittl) + EP6 e EP7 | Estoque para a 3ª semana |
+| **19/12, 26/12 e 29/12** | **Dias de gravação de dezembro**: o que gravar em cada um está em [08 · Cronograma](08-cronograma.md) | Estoque até 24/01 |
 | 30/12 | Agendar janeiro inteiro (Meta Business Suite, YouTube Studio, TikTok) | Tudo agendado |
 | 31/12 | Story de "amanhã começa algo novo…" (teaser) | Expectativa |
 
@@ -26,30 +23,9 @@
 
 ## FASE 1: Janeiro 2027 (Atração e Série)
 
-**Ritmo semanal:** 1 YouTube · 2 episódios da Série · 2 a 3 cortes do YouTube · 1 Carrossel · Stories diários. Tudo replicado no TikTok/Shorts. **Tudo sai de 1 dia de gravação por semana.**
+**Ritmo semanal:** YouTube de conteúdo (ter) + YouTube da Série (sex) + 7 verticais (Reels/TikTok/Shorts) + 1 carrossel + stories diários. **Tudo sai de 1 dia de gravação por semana.**
 
-| Dia | Seg | Ter | Qua | Qui | Sex | Sáb | Dom |
-|---|---|---|---|---|---|---|---|
-| Padrão | Reel **Série EP** | Reel técnico | Carrossel | Reel **Série EP** | Reel IA/Kittl | YouTube + corte | Reel história/propósito |
-
-### Semana 1 (01–03/01)
-- **Sex 01/01:** R01 (Abertura da Série) + **Y01 no YouTube** ⭐
-- **Sáb 02/01:** R09 (Como nasceu a Crewolada)
-- **Dom 03/01:** R13 (Marca com propósito em 3 perguntas)
-
-### Semana 2 (04–10/01)
-- Seg: Série EP2 (DozeDois ou TwelveTwo?) · Ter: R02 (Quanto custa) · Qua: Carrossel "Guia de malhas" · Qui: Série EP3 (decidi o nome: o motivo) · Sex: R05 (Versículo com IA) · Sáb: **Y02 DTF guia completo** · Dom: R07 (Erro de 18 anos)
-
-### Semana 3 (11–17/01)
-- Seg: Série EP4 (conceito FOCO) · Ter: R03 (DTF descascou) · Qua: Carrossel "Medidas de estampa" · Qui: Série EP5 (logo 12:2 no Kittl) · Sex: R16 (Mockup Kittl) · Sáb: **Y03 Kittl do zero** · Dom: R14 (Camiseta de igreja)
-
-### Semana 4 (18–24/01)
-- Seg: Série EP6 (5 estampas: vote!) · Ter: R04 (DTF x Silk) · Qua: Carrossel "10 erros" · Qui: Série EP7 (escolhendo a malha) · Sex: R06 (Tier list de malhas) · Sáb: **YouTube "Quanto custa abrir uma marca"** · Dom: R10 (Fornecedores)
-
-### Semana 5 (25–31/01)
-- Seg: Série EP8 (DTF ou silk: orçamentos) · Ter: R12 (Sublimação não) · Qua: Carrossel "Precificação" · Qui: Série EP9 (etiqueta, tag e embalagem) · Sex: R11 (Com R$ 1.000) · Sáb: **YouTube "Compilado Série: mês 1"** · Dom: R15 (Avaliando sua marca #1)
-
----
+➡️ **A grade semanal, o roteiro hora a hora do Dia D, os stories dos 7 dias e o calendário semana a semana (jan a mar) estão em [08 · Cronograma](08-cronograma.md).**
 
 ## FASE 2: Fevereiro 2027 (Conversão do Curso DTF)
 
@@ -80,31 +56,9 @@
 
 ---
 
-## Rotina: 1 dia de gravação por semana ("long-first")
+## Rotina de gravação
 
-Você tem **1 dia por semana**. Então tudo nasce do vídeo longo:
-
-```
-DIA DE GRAVAÇÃO (4–5 h)
- ├─ 1 vídeo longo do YouTube (20–30 min gravados)  → gera 3 a 5 cortes
- ├─ 2 episódios da Série DozeDois (curtos, verticais, 60–90 s cada)
- ├─ 10 min de "B-roll": prensa, peças, mãos, Kittl na tela, embalagem
- └─ 3–5 stories gravados de reserva
-```
-
-| Bloco | Quando | Duração |
-|---|---|---|
-| Pauta da semana (Claude prepara os roteiros a partir deste plano) | Dia anterior | 30 min |
-| **Gravação** | Dia fixo | 4–5 h |
-| Edição assistida pelo Claude (fluxo abaixo) + ajuste fino no CapCut | 1–2 noites | 2–3 h |
-| Agendamento | Mesmo dia da edição | 30 min |
-| Stories e respostas | Todo dia | 20–30 min |
-| Revisão de métricas | Domingo | 20 min |
-
-**Dicas para o vídeo longo render cortes:**
-- Grave na **horizontal em 4K** (ou 1080p com enquadramento aberto). Assim dá para recortar na vertical sem perder qualidade.
-- A cada tópico, **recomece com uma frase de gancho** ("Agora, o erro que mais descasca DTF é…"). Cada tópico vira um Reel sozinho.
-- Fale olhando para a câmera, com a peça na mão. Mantenha o fundo fixo (arara + prensa).
+Veja o roteiro completo do Dia D em [08 · Cronograma](08-cronograma.md).
 
 ## Edição com o Claude (sem editor)
 

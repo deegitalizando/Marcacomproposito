@@ -11,6 +11,7 @@ Plano de ação para reativar o projeto **Marca com Propósito** (@marcacompropo
 | [05 · Calendário e produção](estrategia-2027/05-calendario-e-producao.md) | Pré-produção em dezembro, janeiro dia a dia, fev–dez, rotina, métricas |
 | [06 · Produtos e funil](estrategia-2027/06-produtos-e-funil.md) | Escada de produtos, Curso DTF + Toca do Silk, funil, ideias de SaaS |
 | [07 · A marca DozeDois](estrategia-2027/07-marca-dozedois.md) | Nome, conceito Hebreus 12:2, Drop 1, mapa dos 20 episódios, orçamento |
+| [08 · Cronograma](estrategia-2027/08-cronograma.md) | **Dia D hora a hora, grade semanal (YouTube, Reels, Shorts, TikTok, stories), calendário dez–mar, banco de virais** |
 
 ## As 6 decisões mais importantes
 1. **Posicionamento:** "18 anos de marca. Fé, rua e camiseta." Cristão declarado, conteúdo útil para todos (regra 7/2/1).
