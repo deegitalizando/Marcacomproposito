@@ -19,17 +19,19 @@
 
 Modelando o "Do Zero ao 10k" do Rafael Wencel, com o seu diferencial:
 
-> **Você vai criar, em público, uma marca nova do zero, com R$ 1.000, e documentar tudo em episódios.**
+> **Você vai criar, em público, a marca DozeDois (Hebreus 12:2) do zero, com R$ 1.000, e documentar tudo em episódios.**
+>
+> Conceito, nome, drops e mapa dos 20 episódios: veja [07 · A marca DozeDois](07-marca-dozedois.md).
 
 - Nome, conceito (com propósito), logo com IA, primeira estampa, escolha de malha, orçamento de DTF x silk, mockup, foto, pré-venda, primeira venda, números reais.
 - **A audiência participa:** vota no nome, na estampa e na cor (enquetes nos stories). Isso gera engajamento e sensação de "marca nossa".
-- **Episódio 1 em 01/01/2027:** "Ano novo, marca nova: vou criar uma marca de roupas do zero com R$ 1.000 e te mostrar tudo."
+- **Episódio 1 em 01/01/2027:** "Ano novo, marca nova: vou criar uma marca de roupas do zero com R$ 1.000, e ela começa em Hebreus 12:2."
 - Ritmo: **2 episódios por semana** (seg e qui) nos Reels/TikTok + **1 compilado mensal** no YouTube.
 - Meta pública: "R$ 10 mil em vendas até o fim de março" (ou outra meta realista para você).
 - **Por que funciona:** retenção entre episódios, seguidores que voltam, prova de que o método funciona e venda natural do curso ("tudo o que eu usei está no curso").
 - Bônus estratégico: o lucro da marca da série pode ir para uma causa (ONG, missão, projeto social) e virar narrativa de **propósito real**.
 
-> ⚠️ Se não quiser criar outra marca, a alternativa é **"Adotar uma marca"**: escolher um seguidor iniciante e mentorar a marca dele em público. Menos controle, mas muita conexão.
+> Depois da série, a variação **"Adotar uma marca"** (mentorar a marca de um seguidor em público) pode virar a temporada 2.
 
 ---
 

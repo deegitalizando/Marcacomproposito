@@ -6,16 +6,17 @@
 |---|---|---|
 | 12–15/12 | Arrumar o perfil: bio, nome com palavra-chave, destaques, foto. Criar o TikTok. Ajustar banner e playlists no YouTube. | Perfis prontos |
 | 12–15/12 | Preencher a **Auditoria** (arquivo 01) e me enviar | Dados reais |
-| 14–16/12 | Revisar o **Curso DTF Rápido**: página de vendas, checkout (Hotmart), preço R$ 37, order bump | Produto vendendo |
+| 14–16/12 | **Curso DTF Rápido**: alinhar com o sócio da Toca do Silk a venda avulsa; criar oferta própria na Hotmart a R$ 37 (mantendo o order bump na Toca) | Produto vendendo sozinho |
+| 14–18/12 | **DozeDois**: busca no INPI (classe 25), garantir @ e domínio (veja o arquivo 07) | Nome seguro |
 | 15/12 | Configurar automação de DM (ManyChat ou similar) para as palavras: KITTL, PLANILHA, 1000, DTF | Automação ativa |
 | 15/12 | Cadastrar como afiliado do Kittl | Link de afiliado |
 | 16/12 | Criar o **lead magnet**: "Calculadora de preço de camiseta" (planilha) | Isca pronta |
 | 16/12 | Criar o canal/comunidade no WhatsApp "Marca com Propósito" | Lista própria |
 | 17–18/12 | Montar o cenário fixo de gravação (arara, prensa, luz) | Set pronto |
-| **19–20/12** | **Gravação em lote 1:** R01–R16 (16 reels) | 16 vídeos brutos |
-| 21–22/12 | **Gravação YouTube:** Y01 e Y02 | 2 vídeos longos |
-| 23–27/12 | Natal: edição (ou editor) + capas + legendas | Material pronto |
-| 28–29/12 | **Gravação em lote 2:** Y03 + episódios 2–4 da Série + 4 carrosséis | Mais estoque |
+| **19/12 (dia de gravação 1)** | Y01 (abertura da Série) + EP2 e EP3 + R09 (história da Crewolada) | 1 longo + 3 curtos |
+| 20–23/12 | Edição com o fluxo do Claude (abaixo) + capas no Kittl | Material pronto |
+| **26/12 (dia de gravação 2)** | Y02 (DTF guia completo) + EP4 e EP5 + R02, R05 | 1 longo + 4 curtos |
+| **28 ou 29/12 (extra, se der)** | Y03 (Kittl) + EP6 e EP7 | Estoque para a 3ª semana |
 | 30/12 | Agendar janeiro inteiro (Meta Business Suite, YouTube Studio, TikTok) | Tudo agendado |
 | 31/12 | Story de "amanhã começa algo novo…" (teaser) | Expectativa |
 
@@ -25,7 +26,7 @@
 
 ## FASE 1: Janeiro 2027 (Atração e Série)
 
-**Ritmo semanal:** 5 Reels · 1 Carrossel · 1 YouTube · Stories diários · tudo replicado no TikTok/Shorts.
+**Ritmo semanal:** 1 YouTube · 2 episódios da Série · 2 a 3 cortes do YouTube · 1 Carrossel · Stories diários. Tudo replicado no TikTok/Shorts. **Tudo sai de 1 dia de gravação por semana.**
 
 | Dia | Seg | Ter | Qua | Qui | Sex | Sáb | Dom |
 |---|---|---|---|---|---|---|---|
@@ -37,22 +38,22 @@
 - **Dom 03/01:** R13 (Marca com propósito em 3 perguntas)
 
 ### Semana 2 (04–10/01)
-- Seg: Série EP2 (o nome: enquete) · Ter: R02 (Quanto custa) · Qua: Carrossel "Guia de malhas" · Qui: Série EP3 (propósito e público) · Sex: R05 (Versículo com IA) · Sáb: **Y02 DTF guia completo** · Dom: R07 (Erro de 18 anos)
+- Seg: Série EP2 (DozeDois ou TwelveTwo?) · Ter: R02 (Quanto custa) · Qua: Carrossel "Guia de malhas" · Qui: Série EP3 (decidi o nome: o motivo) · Sex: R05 (Versículo com IA) · Sáb: **Y02 DTF guia completo** · Dom: R07 (Erro de 18 anos)
 
 ### Semana 3 (11–17/01)
-- Seg: Série EP4 (logo com IA) · Ter: R03 (DTF descascou) · Qua: Carrossel "Medidas de estampa" · Qui: Série EP5 (primeira estampa: votação) · Sex: R16 (Mockup Kittl) · Sáb: **Y03 Kittl do zero** · Dom: R14 (Camiseta de igreja)
+- Seg: Série EP4 (conceito FOCO) · Ter: R03 (DTF descascou) · Qua: Carrossel "Medidas de estampa" · Qui: Série EP5 (logo 12:2 no Kittl) · Sex: R16 (Mockup Kittl) · Sáb: **Y03 Kittl do zero** · Dom: R14 (Camiseta de igreja)
 
 ### Semana 4 (18–24/01)
-- Seg: Série EP6 (escolhendo a malha) · Ter: R04 (DTF x Silk) · Qua: Carrossel "10 erros" · Qui: Série EP7 (orçamentos) · Sex: R06 (Tier list de malhas) · Sáb: **YouTube "Quanto custa abrir uma marca"** · Dom: R10 (Fornecedores)
+- Seg: Série EP6 (5 estampas: vote!) · Ter: R04 (DTF x Silk) · Qua: Carrossel "10 erros" · Qui: Série EP7 (escolhendo a malha) · Sex: R06 (Tier list de malhas) · Sáb: **YouTube "Quanto custa abrir uma marca"** · Dom: R10 (Fornecedores)
 
 ### Semana 5 (25–31/01)
-- Seg: Série EP8 (mockup e fotos) · Ter: R12 (Sublimação não) · Qua: Carrossel "Precificação" · Qui: Série EP9 (abrindo a pré-venda!) · Sex: R11 (Com R$ 1.000) · Sáb: **YouTube "Compilado Série: mês 1"** · Dom: R15 (Avaliando sua marca #1)
+- Seg: Série EP8 (DTF ou silk: orçamentos) · Ter: R12 (Sublimação não) · Qua: Carrossel "Precificação" · Qui: Série EP9 (etiqueta, tag e embalagem) · Sex: R11 (Com R$ 1.000) · Sáb: **YouTube "Compilado Série: mês 1"** · Dom: R15 (Avaliando sua marca #1)
 
 ---
 
 ## FASE 2: Fevereiro 2027 (Conversão do Curso DTF)
 
-- **Série:** pré-venda → produção (DTF ao vivo) → entrega → números do mês.
+- **Série DozeDois (EP10–17):** fotos → **pré-venda** → produção (DTF ao vivo, ponte para o curso) → entrega → lucro real → erros. Mapa completo no arquivo 07.
 - **Campanha "Fevereiro do DTF"** (2 semanas):
   - Semana 1: conteúdos de dor (descascou, borda branca, prensa ou ferro, qual filme)
   - Semana 2: provas e oferta (depoimentos, bastidor do curso, **live no YouTube "Tira-dúvidas de DTF"** com oferta ao final)
@@ -79,22 +80,49 @@
 
 ---
 
-## Rotina semanal de produção (para não morrer no caminho)
+## Rotina: 1 dia de gravação por semana ("long-first")
+
+Você tem **1 dia por semana**. Então tudo nasce do vídeo longo:
+
+```
+DIA DE GRAVAÇÃO (4–5 h)
+ ├─ 1 vídeo longo do YouTube (20–30 min gravados)  → gera 3 a 5 cortes
+ ├─ 2 episódios da Série DozeDois (curtos, verticais, 60–90 s cada)
+ ├─ 10 min de "B-roll": prensa, peças, mãos, Kittl na tela, embalagem
+ └─ 3–5 stories gravados de reserva
+```
 
 | Bloco | Quando | Duração |
 |---|---|---|
-| Planejar temas da semana + responder comentários com ideias | Seg (manhã) | 1 h |
-| **Gravação em lote** (6–8 reels + 1 YouTube) | 1 dia fixo por semana | 4–5 h |
-| Edição (você ou editor) | Ter/Qua | — |
-| Agendamento + legendas | Qui | 1 h |
-| Stories e interação | Todo dia | 20–30 min |
-| Revisão de métricas | Dom | 30 min |
+| Pauta da semana (Claude prepara os roteiros a partir deste plano) | Dia anterior | 30 min |
+| **Gravação** | Dia fixo | 4–5 h |
+| Edição assistida pelo Claude (fluxo abaixo) + ajuste fino no CapCut | 1–2 noites | 2–3 h |
+| Agendamento | Mesmo dia da edição | 30 min |
+| Stories e respostas | Todo dia | 20–30 min |
+| Revisão de métricas | Domingo | 20 min |
 
-**Ferramentas sugeridas:** CapCut (edição + legendas automáticas) · Kittl (artes/capas/mockups) · Meta Business Suite (agendamento IG/FB) · ManyChat (automação de DM) · Hotmart (curso) · Notion ou Trello (pauta) · Celular + lapela + ring light.
+**Dicas para o vídeo longo render cortes:**
+- Grave na **horizontal em 4K** (ou 1080p com enquadramento aberto). Assim dá para recortar na vertical sem perder qualidade.
+- A cada tópico, **recomece com uma frase de gancho** ("Agora, o erro que mais descasca DTF é…"). Cada tópico vira um Reel sozinho.
+- Fale olhando para a câmera, com a peça na mão. Mantenha o fundo fixo (arara + prensa).
 
-> **Investimento que mais acelera:** um **editor freelancer** (cortes de Reels a partir do YouTube). Libera você para gravar e vender.
+## Edição com o Claude (sem editor)
 
----
+O Claude **não substitui o CapCut** para o acabamento visual, mas pode fazer o trabalho pesado:
+
+| Etapa | O Claude faz | Você faz |
+|---|---|---|
+| 1. Transcrição | Transcreve o vídeo longo e marca os tempos (Whisper) | Envia o arquivo |
+| 2. Escolha dos cortes | Lê a transcrição e escolhe os 3 a 5 melhores trechos com gancho, início e fim | Aprova a lista |
+| 3. Cortes 9:16 | Corta e enquadra na vertical (ffmpeg) | — |
+| 4. Legendas | Gera e queima legendas no estilo da marca | Revisa erros de português |
+| 5. Textos | Títulos, descrição e capítulos do YouTube, legendas dos Reels, hashtags, roteiro de stories | Ajusta o tom |
+| 6. Capa | Texto e briefing da thumbnail | Monta no Kittl |
+| 7. Acabamento | — | Música, zoom e efeitos no CapCut (opcional) |
+
+> **Próximo passo sugerido:** transformar esse fluxo numa **skill do Claude** ("cortes-marca-com-proposito"). Você manda o vídeo e recebe os cortes legendados + textos. O ideal é rodar no Claude Code no seu computador, porque vídeo em 4K é pesado para enviar pela internet.
+
+**Ferramentas:** Claude (roteiro, transcrição, cortes, textos) · CapCut (acabamento) · Kittl (capas e artes) · Meta Business Suite (agendamento IG/FB) · ManyChat (DM automática) · Hotmart (curso) · celular + microfone de lapela + ring light.
 
 ## Métricas: o que acompanhar todo domingo
 

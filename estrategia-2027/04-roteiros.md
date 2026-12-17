@@ -11,8 +11,9 @@
 ### R01 · Abertura da Série (postar 01/01/2027) ⭐
 - **Gancho:** "Ano novo, marca nova. Vou criar uma marca de roupas do zero com R$ 1.000, e você vai ver TUDO."
 - **Contexto:** "Eu tenho a Crewolada há 18 anos. Ela nasceu de um evento de black music cristã. Agora eu vou provar que dá pra começar do zero em 2027."
+- **O propósito (mostrar a Bíblia aberta ou o texto na tela):** "E essa marca nasce de um versículo: Hebreus 12:2. 'Olhando firmemente para Jesus.' Uma marca pra uma geração que corre com foco."
 - **Regras do desafio (texto na tela):** R$ 1.000 · do zero · números abertos · você decide junto.
-- **CTA:** "Episódio 2: o nome da marca, e quem escolhe é você. Comenta uma ideia de nome aqui."
+- **CTA:** "Episódio 2: eu tenho dois nomes pra ela, e quero sua opinião. Me segue pra não perder."
 - **Legenda:** "EP 01 | Marca com Propósito do Zero 🔥 Me segue pra acompanhar a série."
 
 ### R02 · Quanto custa UMA camiseta de marca
@@ -103,15 +104,15 @@
 
 ### Y01 · "Vou criar uma marca de roupas do zero com R$ 1.000 em 2027" (lançamento 01/01) ⭐
 **Duração:** 12–18 min
-1. **0:00 Gancho:** mostrar a Crewolada, os 18 anos e o desafio.
+1. **0:00 Gancho:** mostrar a Crewolada, os 18 anos e o desafio: "e a nova marca nasce de Hebreus 12:2".
 2. **1:00 Quem sou eu:** a história curta da Crewolada (evento de black music cristã).
 3. **3:00 As regras:** R$ 1.000, números abertos, prazo e meta.
 4. **4:30 Os 10 passos que vou seguir:** propósito → nome → identidade → estampa → malha → técnica → mockup → pré-venda → produção → pós-venda.
-5. **10:00 Passo 1 ao vivo:** propósito e público da nova marca (preencher na tela).
+5. **10:00 Passo 1 ao vivo:** propósito e público da nova marca (preencher na tela): o conceito "FOCO / olhos fitos / corrida". Apresentar os dois nomes candidatos (DozeDois e TwelveTwo).
 6. **14:00 Convite:** "você decide comigo nos comentários e no Instagram".
 7. **CTA:** inscrever, ativar o sininho e Instagram para votar. Card para o Curso DTF.
 
-**Thumbnail:** você segurando uma camiseta + nota de R$ 1.000 + texto "MARCA DO ZERO".
+**Thumbnail:** você segurando uma camiseta lisa + nota de R$ 1.000 + texto "MARCA DO ZERO" + "12:2" grande.
 
 ### Y02 · "DTF: guia completo para iniciantes (2027)"
 **Duração:** 15–25 min
